@@ -24,7 +24,7 @@ NANA_LISTBOX_AUTO_DRAW_AT_SCOPE_EXIT(listbox);
 // ...
 ```
 
-```NANA_LISTBOX_AUTO_DRAW_AT_SCOPE_EXIT``` is a macro. Here's the code.
+```NANA_LISTBOX_AUTO_DRAW_AT_SCOPE_EXIT``` is a macro.
 ```c++
 #pragma once
 
