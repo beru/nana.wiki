@@ -16,7 +16,7 @@ listbox.auto_draw(false);
 listbox.auto_draw(true);
 ```
 
-I think adding two lines of code is tedious and prone to bugs. So I would use this way.
+I think adding two lines of code is tedious and prone to bugs. So instead I would write in this way.
 ```c++
 NANA_LISTBOX_AUTO_DRAW_AT_SCOPE_EXIT(listbox);
 // a lot of operations in here...
