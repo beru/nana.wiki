@@ -4,4 +4,4 @@ Welcome to the nana wiki!
 
 [How to prevent blurry looking window in High-DPI environment?](howto_High-DPI)
 
-[How to speedup listbox drawing?](howto_speedup_listbox)
+[How to speedup appending items into listbox?](howto_speedup_appending_items_into_listbox)
